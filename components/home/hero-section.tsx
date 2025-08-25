@@ -19,11 +19,11 @@ const HeroSection = () => {
                 <div className="flex-1 space-y-8 text-center md:text-left">
 
 
-                    <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">Expore the World Through
+                    <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">Explore the World Through
                         <span className="bg-gradient-to-r from-violet-400 to-indigo-400 bg-clip-text text-transparent">{" "}Words</span>
                     </h1>
 
-                    <p className="mx-auto max-w-2xl text-lg text-gray-300 md:text-xl">
+                    <p className="max-w-2xl text-lg text-gray-300 md:text-xl">
                         Discover insightful articles, thought-provoking stories, and expert
                         perspectives on technology, lifestyle, and innovation.
                     </p>
@@ -59,7 +59,7 @@ const HeroSection = () => {
                             <div className="text-sm text-gray-400">Monthly Readers</div>
                         </div>
                     </div>
-
+                    
                 </div>
 
 
@@ -76,7 +76,7 @@ const HeroSection = () => {
                     >
                         <Image
                             src="https://images.unsplash.com/photo-1485988412941-77a35537dae4?q=80&w=2992&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                            alt="Illustration for the blog"
+                            alt="Abstract illustration representing creative writing and storytelling"
                             fill
                             className="object-cover"
                         />
